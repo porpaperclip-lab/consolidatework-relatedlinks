@@ -1,289 +1,51 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="th">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>รวม Link ในการทำงาน</title>
-    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-
-    <base target="_blank">
-    
-    <style>
-        /* ================= ตัวแปรสีและขนาด ================= */
-        :root {
-            --primary-color: #1a73e8;
-            --primary-hover: #1557b0; 
-            --bg-color: #f0f4f8;
-            --card-bg: #ffffff;
-            --text-main: #333333;
-            --text-muted: #5f6368;
-            --sidebar-width: 260px;
-        }
-
-        body {
-            font-family: 'Sarabun', sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            line-height: 1.6;
-            margin: 0;
-            padding: 40px 20px 40px calc(var(--sidebar-width) + 40px); 
-        }
-
-        /* ================= Navbar ด้านซ้าย ================= */
-        .navbar {
-            background-color: var(--card-bg);
-            box-shadow: 2px 0 10px rgba(0,0,0,0.08);
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: var(--sidebar-width);
-            height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: flex-start;
-            gap: 15px;
-            padding: 30px 20px;
-            z-index: 1000;
-            box-sizing: border-box;
-            overflow-y: auto;   
-        }
-
-        .menu-header {
-            font-size: 2.2em;
-            font-weight: 700;
-            color: var(--primary-color);
-            padding: 0 16px;
-            margin-bottom: 20px;
-            letter-spacing: 1px;
-        }
-
-        .navbar a {
-            color: var(--text-muted);
-            text-decoration: none;
-            font-size: 16px;
-            font-weight: 400;
-            padding: 12px 16px;
-            border-radius: 8px;
-            transition: all 0.3s ease;
-            display: block;
-            line-height: 1.4;
-        }
-
-        .navbar a:hover {
-            background-color: #f1f3f4;
-            color: var(--primary-color);
-        }
-
-        /* ================= เลย์เอาต์หลัก ================= */
-        .content-container {
-            max-width: 1100px; /* ขยายพื้นที่หน้าจอเล็กน้อยเพื่อให้กล่องกระจายสัดส่วนได้สมดุล */
-            margin: 0 auto;
-            width: 100%;
-        }
-
-        .main-header {
-            text-align: center;
-            font-size: 2.2em;
-            font-weight: 600; 
-            color: var(--primary-color);
-            margin-top: 10px;
-            margin-bottom: 40px; 
-            letter-spacing: 0.5px;
-        }
-
-        /* ปรับดีไซน์กริดใหม่เพื่อให้กล่องเยื้องสัดส่วนแถว 3 และ แถว 2 ได้สวยงาม ไม่เหลือช่องว่างที่ฝั่งขวา */
-        .grid-layout {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
-            gap: 30px; 
-        }
-
-        /* กล่องเนื้อหาหลัก */
-        .card-box {
-            background-color: var(--card-bg);
-            border: 3px solid #333333; 
-            border-radius: 12px;
-            padding: 30px; 
-            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-            box-sizing: border-box;
-            align-self: start; 
-        }
-
-        /* ================= หัวข้อ, คำอธิบาย และเนื้อหาในกล่อง ================= */
-        .card-box h2 {
-            width: 100%;
-            text-align: center;
-            font-size: 1.4em; 
-            font-weight: 500; 
-            color: var(--text-main);
-            margin: 0 0 5px 0;
-        }
-
-        .card-box .caption {
-            text-align: center;
-            font-size: 0.95em;
-            color: #888888; 
-            margin: 0 0 25px 0;
-            padding-bottom: 15px;
-            border-bottom: 2px dashed #e0e0e0; 
-        }
-
-        /* ================= ตกแต่งรายการ ================= */
-        .card-box ol {
-            margin: 0;
-            padding-left: 25px; 
-            font-size: 1.1em;
-            color: var(--text-muted);
-            text-align: left; 
-        }
-
-        .card-box ol li {
-            margin-bottom: 14px; 
-        }
-
-        .card-box ol li a {
-            color: var(--text-muted); 
-            text-decoration: none; 
-            transition: color 0.3s ease, text-decoration 0.3s ease;
-            display: inline-block;
-        }
-
-        .card-box ol li a:hover {
-            color: var(--primary-color); 
-            text-decoration: underline; 
-        }
-
-        /* ================= Responsive (มือถือ) ================= */
-        @media (max-width: 900px) {
-            .main-header {
-                font-size: 1.8em; 
-            }
-        }
-
-        @media (max-width: 768px) {
-            body {
-                padding: 120px 20px 40px 20px;
-            }
-            .navbar {
-                width: 100%;
-                height: auto;
-                flex-direction: row;
-                overflow-x: auto;
-                white-space: nowrap;
-                padding: 15px 20px;
-                box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>รวม Link ในการทำงาน | CS Knowledge Base</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&family=Material+Symbols+Outlined&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-
-    <nav class="navbar">
-        <div class="menu-header">MENU</div>
-        <a href="https://porpaperclip-lab.github.io/csteamknowledgebase/#" target="_self"><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-right: 8px; color: #1a73e8;">home_work</span>ศูนย์รวมข้อมูลทีม CS</a>
-        <a href="https://porpaperclip-lab.github.io/notebooklmcsteam/" target="_self"><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-right: 8px; color: #1a73e8;">cognition_2</span>คุยกับ AI</a>
-        <a href="https://porpaperclip-lab.github.io/consolidatework-relatedlinks/" target="_self"><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-right: 8px; color: #1a73e8;">dataset_linked</span>รวม Link ในการทำงาน</a>
-        <a href="https://porpaperclip-lab.github.io/csteamfaq/" target="_self"><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-right: 8px; color: #1a73e8;">quiz</span>FAQ</a>
-        <a href="https://porpaperclip-lab.github.io/emailbriefing" target="_self"><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-right: 8px; color: #1a73e8;">attach_email</span>อีเมลประกาศสำคัญ</a>
-        <a href="https://porpaperclip-lab.github.io/csteam-trainer/" target="_self"><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-right: 8px; color: #1a73e8;">schema</span>โครงสร้างผลิตภัณฑ์</a>
-    </nav>
-
-    <div class="content-container">
-        
-        <h1 class="main-header">รวม Link ในการทำงาน</h1>
-        
-        <div class="grid-layout">
-            
-            <div class="card-box">
-                <h2>Motor</h2>
-                <p class="caption">ข้อมูลเพิ่มเติมประกันภัยรถยนต์</p>
-                <ol>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1NDcHg_IdnNsclaPVhF-n4MzBRrO2h76J_I6twPatvwE/edit?gid=0#gid=0">ศูนย์/อู่/ร้านกระจก/รถยก</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://www.appsheet.com/start/a6d65244-2e0c-476b-906d-154df2273332?platform=desktop#vss=H4sIAAAAAAAAA7XPoQ7CMBAG4Hc53SeoJQhCwEAwFFHWW9KwtcvWAUtTwTtgkIBEgerj9FHoBgSHGvL-S777z8JW4m5meLIBurTfaYwNULAM5k2BDCiDgVam1BkDwmDK81cY_CH4R_DX4E_B34M_Bn8L_tyFFwYO3Ip8VIMVUNsHSv_RlIAUqIxMJZbthdaL8luL69aKwW8JHIG8NnydYfdylJyLWaqTukKxiLV7q1uN1HBfcCUmWsRDKc8qdE8HaYRZ0wEAAA==&view=%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%99%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2&appName=Suvey-836806994">รายชื่อ SURVEY / นัดหมาย</a><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-left: 8px; color: #1a73e8;">captive_portal</span></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1V492pj6UgLQpnsZAsu4Sb3gqv_QHvl7zAZCNkLRn-vY/edit?gid=1935120937#gid=1935120937">Self Claim / Live Stream</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1OHr67FxNzMQt_lqx013K2dK6HlPYRy4IJPVSY2Uqkmk/edit?gid=1545077575#gid=1545077575">Big Claim Report</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1oLjRgTnyb74A1mEzUQyY_Q3hdqJF3qjkcluIH0385cU/edit?gid=220533786#gid=220533786">Roadside Assistance</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1bmIcpV2tfNs-w2ePBnKoZ5Gpp6vOHkQq2uDppKDUxw8/edit?gid=158780783#gid=158780783">เลขพัสดุกรมธรรม์</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/142db85yFwIeVRt4GBZPNpwtge85rchwC/edit?gid=1884987467#gid=1884987467">รายชื่อ BYD แถมฟรีปี 2</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                </ol>
-            </div>
-
-            <div class="card-box">
-                <h2>Health</h2>
-                <p class="caption">ข้อมูลเพิ่มเติมประกันสุขภาพ</p>
-                <ol>
-                    <li><a href="https://redash.easysunday.com/queries/687">TLG ยกเลิกกรมธรรม์</a><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-left: 8px; color: #1a73e8;">captive_portal</span></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1QoQ96FWGMPsyfs0UPRy7UvkZr2IRv0PcNV39sTMWH5Q/edit?gid=0#gid=0">TLG เลขพัสดุกรมธรรม์</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1VBbNFk7SU521nnkJ-XKF-94pTW2m6PeZ/edit?gid=759568758#gid=759568758">AOK แผนประกัน</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1SjpMHMZP_ZUPNKDPxJg7qT-iFu9fQq_3/edit?gid=131239339#gid=131239339">AOK Refund</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1M7XuBTuOKAYIUIj2_1NEsYkg6gXXYw8xii4WuK_BvMY/edit?gid=0#gid=0">NextPT เลขพัสดุกรมธรรม์</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/13M9zkyFN4hcsooQe9FGhVeYWbJmyI1R_2MjS6sHgTds/edit?gid=0#gid=0">NextPT ยกเลิกกรมธรรม์</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/19Ai6Zm6OHZwSej8M8epgc6cKn0Gk5Kq7/edit?gid=1186527256#gid=1186527256">NextPT Refund</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1r5f2-AZ8rdYUOavfWYIYIxnjlsdVeAf3MRQO3O4UEwk/edit?gid=0#gid=0">PPGP เลขพัสดุกรมธรรม์</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1aVEVqTLaxfDE5gX2qL7KAnGaWauCPhtFn8THgzZsfEw/edit?usp=sharing">PPGP ยกเลิกกรมธรรม์</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1j62V-KtQ4OmKRBcpO-0af_kJlQLbr7-0/edit?usp=sharing">PPGP Refund</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/19nzRdYe97NVTqejD4NUTtcVeKorhiabdpe1B41UNZ3M/edit?gid=0#gid=0">Retail เลขพัสดุกรมธรรม์</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1snWeLX1QFHJph_aaYoCezUWE7ru7zJIh/edit?gid=2054111117#gid=2054111117">ชื่อพนักงานโบรกเกอร์อื่น</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                </ol>
-            </div>
-
-            <div class="card-box">
-                <h2>Crescent Health</h2>
-                <p class="caption">ข้อมูลเพิ่มเติมเครสเซนท์ เฮลท์</p>
-                <ol>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1ruWnmGGcX2BBtqPl90MXgWyKRssOg8ESUwuWuBxcLOg/edit?gid=1425908673#gid=1425908673">โรงพยาบาลในเครือ</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1_5EIrkg9ZQbc1BeQZpPOAty7sR6NO2Th/edit?gid=2059321033#gid=2059321033">รายชื่อรพ.ที่มีรหัสผ่าน</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/12-_PXwkotP2EHCGwbBvraTHLrPzmFZe5yXgRSIbPhYQ/edit?usp=sharing">ตรวจสอบ Pre-Arrangement</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                </ol>
-            </div>
-
-            <div class="card-box">
-                <h2>System</h2>
-                <p class="caption">ระบบในการทำงาน</p>
-                <ol>
-                    <li><a href="https://192.11.0.11/IBSWeb/index.jsp">Gisweb</a><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-left: 8px; color: #1a73e8;">captive_portal</span></li>
-                    <li><a href="https://back-office.easysunday.com/en/">Back office (Retail)</a><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-left: 8px; color: #1a73e8;">captive_portal</span></li>
-                    <li><a href="https://sundaytechnologies.my.salesforce.com/">Salesforce</a><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-left: 8px; color: #1a73e8;">captive_portal</span></li>
-                    <li><a href="https://th.ebaocloud.com/gi/html/index.html">ebaocloud (ดีชัวรันส์)</a><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-left: 8px; color: #1a73e8;">captive_portal</span></li>
-                    <li><a href="https://tpa.easysunday.care/login">Crescent Health TPA</a><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-left: 8px; color: #1a73e8;">captive_portal</span></li>
-                    <li><a href="https://eb-back-office.easysunday.com/">EB 2.0</a><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-left: 8px; color: #1a73e8;">captive_portal</span></li>
-                    <li><a href="https://backoffice.sundayinsurance.co.th/motor/motor-claim/claims/all">Back office (Motor Claim)</a><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-left: 8px; color: #1a73e8;">captive_portal</span></li>
-                    <li><a href="https://admin.easysunday.com/travel/user/login">Login เข้าระบบ Gadget</a><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-left: 8px; color: #1a73e8;">captive_portal</span></li>
-                    <li><a href="https://admin.easysunday.com/gadget">Gadget Admin</a><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-left: 8px; color: #1a73e8;">captive_portal</span></li>
-                    <li><a href="https://admin.easysunday.com/dtac-health">Dtac Health</a><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-left: 8px; color: #1a73e8;">captive_portal</span></li>
-                    <li><a href="https://metabase.easysunday.com/dashboard/238-ndc-data-checking?%25E0%25B9%2580%25E0%25B8%25A5%25E0%25B8%2582%25E0%25B8%2581%25E0%25B8%25A3%25E0%25B8%25A1%25E0%25B  8%259B%25E0%25B8%25B1%25E0%25B8%2582%25E0%25B8%2581%25E0%25B8%25B2%25E0%25B8%25A3%25E0%25B8%2599%25E0%25B8%25B1%25E0%25B8%2594%25E0%25B8%25AB%25E0%25B8%25A1%25E0%25B8%25B2%25E0%25B8%25A2&appName=Suvey-836806994">Metabase</a><span class="material-symbols-outlined" style="font-size: 20px; vertical-align: middle; margin-left: 8px; color: #1a73e8;">captive_portal</span></li>
-                </ol>
-            </div>
-
-            <div class="card-box">
-                <h2>Customer Service</h2>
-                <p class="caption">ตารางงานและระบบบริหารจัดการ</p>
-                <ol>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1w_Lz5OQ1T9vmXEfYoMY_lKAXijsGrPSIaek3abYZ9wA/edit?gid=887972947#gid=887972947">ตารางงาน 2026</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1QZWUVAdO0zYwZKdFaLB9XtNZsW-DrSsutSZhmgKKY4A/edit?gid=980555552#gid=980555552">ลงขอวันหยุด</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/forms/d/1aUefV0ZnT3GeWp1P7-_E8lPEmC39cP5cbz7sbtxdUZA/previewResponse">ฟอร์ม QA โต้แย้งคะแนน</a><img src="https://cdn.simpleicons.org/googleforms/7248B9" alt="Google Forms Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1k9IR1I3dpfMYgKj0pMXeyWIvRumt0_eKThc68pNcfkw/edit?gid=793324533#gid=793324533">เกณฑ์การให้คะแนน QA</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://calendar.google.com/calendar/u/0/r/week">ปฏิทินตารางเทรนนิ่ง</a><img src="https://api.iconify.design/logos:google-calendar.svg" alt="Google Calendar Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://e-hr.easysunday.com/webtime/">ระบบลงลาพักร้อน/ลาป่วย</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/document/d/1dmXHzG1Ami-CeYBHaiLDxwqobQqE_VfZ_l5szQRgIHM/edit?tab=t.0">กฏระเบียบและข้อบังคับ</a><img src="https://cdn.simpleicons.org/googledocs/4285F4" alt="Google Docs Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1-JoRH4_Orq9n5GKmYSsbohjKmO8E4Um42SVYnJTQntA/edit?gid=780507390#gid=780507390">KPI 2026</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1vuQNsFrizVKRGWR42B7ImYf_3LRce2aArUZawuOESB0/edit?gid=731204230#gid=731204230">Miss Call</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                    <li><a href="https://docs.google.com/spreadsheets/d/1vuQNsFrizVKRGWR42B7ImYf_3LRce2aArUZawuOESB0/edit?gid=1806934152#gid=1806934152">Follow-up Case</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                </ol>
-            </div>
-
-            <div class="card-box">
-                <h2>General</h2>
-                <p class="caption">ข้อมูลทั่วไปในการทำงาน</p>
-                <ol>
-                    <li><a href="https://docs.google.com/spreadsheets/d/18eDL6uO5H2qkPuj_7atJibpaDcfoMg3F8XnfqBRl7ps/edit?usp=sharing">ชื่อพนักงานในเครือซันเดย์</a><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="Google Sheets Icon" width="20" height="20" style="vertical-align: middle; margin-left: 8px;" /></li>
-                </ol>
-            </div>
-
-        </div>
+  <a class="skip-link" href="#main">ข้ามไปยังเนื้อหา</a>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <span class="brand-icon material-symbols-outlined" aria-hidden="true">support_agent</span>
+      <div><strong>CS Knowledge</strong><small>ศูนย์รวมข้อมูลทีม CS</small></div>
     </div>
-
+    <nav class="main-nav" aria-label="เมนูหลัก">
+      <a href="https://porpaperclip-lab.github.io/csteamknowledgebase/#"><span class="material-symbols-outlined" aria-hidden="true">home_work</span>ศูนย์รวมข้อมูลทีม CS</a>
+      <a href="https://porpaperclip-lab.github.io/notebooklmcsteam/"><span class="material-symbols-outlined" aria-hidden="true">psychology</span>คุยกับ AI</a>
+      <a href="https://porpaperclip-lab.github.io/consolidatework-relatedlinks/" aria-current="page"><span class="material-symbols-outlined" aria-hidden="true">link</span>รวม Link ในการทำงาน</a>
+      <a href="https://porpaperclip-lab.github.io/csteamfaq/"><span class="material-symbols-outlined" aria-hidden="true">quiz</span>FAQ</a>
+      <a href="https://porpaperclip-lab.github.io/emailbriefing"><span class="material-symbols-outlined" aria-hidden="true">mail</span>อีเมลประกาศสำคัญ</a>
+      <a href="https://porpaperclip-lab.github.io/csteam-trainer/"><span class="material-symbols-outlined" aria-hidden="true">account_tree</span>โครงสร้างผลิตภัณฑ์</a>
+    </nav>
+  </aside>
+  <main class="workspace" id="main">
+    <div class="page">
+      <header class="hero">
+        <div class="hero-icon" aria-hidden="true"><span class="material-symbols-outlined">link</span></div>
+        <div class="hero-text"><p class="eyebrow">Work-related Links</p><h1>รวม Link ในการทำงาน</h1><p>ค้นหาลิงก์ระบบงาน เอกสาร และข้อมูลที่ใช้ในการให้บริการลูกค้า</p></div>
+        <div class="search-wrap" role="search">
+          <label class="sr-only" for="searchInput">ค้นหาลิงก์ในการทำงาน</label>
+          <span class="material-symbols-outlined search-icon" aria-hidden="true">search</span>
+          <input id="searchInput" type="search" placeholder="ค้นหา เช่น Salesforce, Miss Call, Refund" autocomplete="off" disabled>
+          <button class="clear-search" id="clearSearch" type="button" aria-label="ล้างคำค้นหา" hidden>×</button>
+        </div>
+      </header>
+      <section class="links-panel" aria-label="รายการลิงก์">
+        <div class="panel-heading"><h2 id="resultsTitle">หมวดหมู่ลิงก์</h2><span id="totalCount" class="count" role="status" aria-live="polite"></span></div>
+        <div class="category-grid" id="categoryGrid" aria-busy="true"></div>
+        <div id="message" class="notice" role="status">กำลังโหลดรายการลิงก์…</div>
+        <noscript>กรุณาเปิดใช้งาน JavaScript เพื่อดูรายการลิงก์</noscript>
+      </section>
+    </div>
+  </main>
 </body>
 </html>

@@ -1,0 +1,317 @@
+{
+  "categories": [
+    {
+      "id": "motor",
+      "title": "Motor",
+      "description": "ข้อมูลเพิ่มเติมประกันภัยรถยนต์",
+      "icon": "directions_car",
+      "links": [
+        {
+          "id": "motor-01",
+          "title": "ศูนย์/อู่/ร้านกระจก/รถยก",
+          "url": "https://docs.google.com/spreadsheets/d/1NDcHg_IdnNsclaPVhF-n4MzBRrO2h76J_I6twPatvwE/edit?gid=0#gid=0",
+          "type": "sheets"
+        },
+        {
+          "id": "motor-02",
+          "title": "รายชื่อ SURVEY / นัดหมาย",
+          "url": "https://www.appsheet.com/start/a6d65244-2e0c-476b-906d-154df2273332?platform=desktop#vss=H4sIAAAAAAAAA7XPoQ7CMBAG4Hc53SeoJQhCwEAwFFHWW9KwtcvWAUtTwTtgkIBEgerj9FHoBgSHGvL-S777z8JW4m5meLIBurTfaYwNULAM5k2BDCiDgVam1BkDwmDK81cY_CH4R_DX4E_B34M_Bn8L_tyFFwYO3Ip8VIMVUNsHSv_RlIAUqIxMJZbthdaL8luL69aKwW8JHIG8NnydYfdylJyLWaqTukKxiLV7q1uN1HBfcCUmWsRDKc8qdE8HaYRZ0wEAAA==&view=%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%99%E0%B8%B1%E0%B8%94%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2&appName=Suvey-836806994",
+          "type": "appsheet"
+        },
+        {
+          "id": "motor-03",
+          "title": "Self Claim / Live Stream",
+          "url": "https://docs.google.com/spreadsheets/d/1V492pj6UgLQpnsZAsu4Sb3gqv_QHvl7zAZCNkLRn-vY/edit?gid=1935120937#gid=1935120937",
+          "type": "sheets"
+        },
+        {
+          "id": "motor-04",
+          "title": "Big Claim Report",
+          "url": "https://docs.google.com/spreadsheets/d/1OHr67FxNzMQt_lqx013K2dK6HlPYRy4IJPVSY2Uqkmk/edit?gid=1545077575#gid=1545077575",
+          "type": "sheets"
+        },
+        {
+          "id": "motor-05",
+          "title": "Roadside Assistance",
+          "url": "https://docs.google.com/spreadsheets/d/1oLjRgTnyb74A1mEzUQyY_Q3hdqJF3qjkcluIH0385cU/edit?gid=220533786#gid=220533786",
+          "type": "sheets"
+        },
+        {
+          "id": "motor-06",
+          "title": "เลขพัสดุกรมธรรม์",
+          "url": "https://docs.google.com/spreadsheets/d/1bmIcpV2tfNs-w2ePBnKoZ5Gpp6vOHkQq2uDppKDUxw8/edit?gid=158780783#gid=158780783",
+          "type": "sheets"
+        },
+        {
+          "id": "motor-07",
+          "title": "รายชื่อ BYD แถมฟรีปี 2",
+          "url": "https://docs.google.com/spreadsheets/d/142db85yFwIeVRt4GBZPNpwtge85rchwC/edit?gid=1884987467#gid=1884987467",
+          "type": "sheets"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health",
+      "description": "ข้อมูลเพิ่มเติมประกันสุขภาพ",
+      "icon": "health_and_safety",
+      "links": [
+        {
+          "id": "health-01",
+          "title": "TLG ยกเลิกกรมธรรม์",
+          "url": "https://redash.easysunday.com/queries/687",
+          "type": "system"
+        },
+        {
+          "id": "health-02",
+          "title": "TLG เลขพัสดุกรมธรรม์",
+          "url": "https://docs.google.com/spreadsheets/d/1QoQ96FWGMPsyfs0UPRy7UvkZr2IRv0PcNV39sTMWH5Q/edit?gid=0#gid=0",
+          "type": "sheets"
+        },
+        {
+          "id": "health-03",
+          "title": "AOK แผนประกัน",
+          "url": "https://docs.google.com/spreadsheets/d/1VBbNFk7SU521nnkJ-XKF-94pTW2m6PeZ/edit?gid=759568758#gid=759568758",
+          "type": "sheets"
+        },
+        {
+          "id": "health-04",
+          "title": "AOK Refund",
+          "url": "https://docs.google.com/spreadsheets/d/1SjpMHMZP_ZUPNKDPxJg7qT-iFu9fQq_3/edit?gid=131239339#gid=131239339",
+          "type": "sheets"
+        },
+        {
+          "id": "health-05",
+          "title": "NextPT เลขพัสดุกรมธรรม์",
+          "url": "https://docs.google.com/spreadsheets/d/1M7XuBTuOKAYIUIj2_1NEsYkg6gXXYw8xii4WuK_BvMY/edit?gid=0#gid=0",
+          "type": "sheets"
+        },
+        {
+          "id": "health-06",
+          "title": "NextPT ยกเลิกกรมธรรม์",
+          "url": "https://docs.google.com/spreadsheets/d/13M9zkyFN4hcsooQe9FGhVeYWbJmyI1R_2MjS6sHgTds/edit?gid=0#gid=0",
+          "type": "sheets"
+        },
+        {
+          "id": "health-07",
+          "title": "NextPT Refund",
+          "url": "https://docs.google.com/spreadsheets/d/19Ai6Zm6OHZwSej8M8epgc6cKn0Gk5Kq7/edit?gid=1186527256#gid=1186527256",
+          "type": "sheets"
+        },
+        {
+          "id": "health-08",
+          "title": "PPGP เลขพัสดุกรมธรรม์",
+          "url": "https://docs.google.com/spreadsheets/d/1r5f2-AZ8rdYUOavfWYIYIxnjlsdVeAf3MRQO3O4UEwk/edit?gid=0#gid=0",
+          "type": "sheets"
+        },
+        {
+          "id": "health-09",
+          "title": "PPGP ยกเลิกกรมธรรม์",
+          "url": "https://docs.google.com/spreadsheets/d/1aVEVqTLaxfDE5gX2qL7KAnGaWauCPhtFn8THgzZsfEw/edit?usp=sharing",
+          "type": "sheets"
+        },
+        {
+          "id": "health-10",
+          "title": "PPGP Refund",
+          "url": "https://docs.google.com/spreadsheets/d/1j62V-KtQ4OmKRBcpO-0af_kJlQLbr7-0/edit?usp=sharing",
+          "type": "sheets"
+        },
+        {
+          "id": "health-11",
+          "title": "Retail เลขพัสดุกรมธรรม์",
+          "url": "https://docs.google.com/spreadsheets/d/19nzRdYe97NVTqejD4NUTtcVeKorhiabdpe1B41UNZ3M/edit?gid=0#gid=0",
+          "type": "sheets"
+        },
+        {
+          "id": "health-12",
+          "title": "ชื่อพนักงานโบรกเกอร์อื่น",
+          "url": "https://docs.google.com/spreadsheets/d/1snWeLX1QFHJph_aaYoCezUWE7ru7zJIh/edit?gid=2054111117#gid=2054111117",
+          "type": "sheets"
+        }
+      ]
+    },
+    {
+      "id": "crescent-health",
+      "title": "Crescent Health",
+      "description": "ข้อมูลเพิ่มเติมเครสเซนท์ เฮลท์",
+      "icon": "medical_services",
+      "links": [
+        {
+          "id": "crescent-health-01",
+          "title": "โรงพยาบาลในเครือ",
+          "url": "https://docs.google.com/spreadsheets/d/1ruWnmGGcX2BBtqPl90MXgWyKRssOg8ESUwuWuBxcLOg/edit?gid=1425908673#gid=1425908673",
+          "type": "sheets"
+        },
+        {
+          "id": "crescent-health-02",
+          "title": "รายชื่อรพ.ที่มีรหัสผ่าน",
+          "url": "https://docs.google.com/spreadsheets/d/1_5EIrkg9ZQbc1BeQZpPOAty7sR6NO2Th/edit?gid=2059321033#gid=2059321033",
+          "type": "sheets"
+        },
+        {
+          "id": "crescent-health-03",
+          "title": "ตรวจสอบ Pre-Arrangement",
+          "url": "https://docs.google.com/spreadsheets/d/12-_PXwkotP2EHCGwbBvraTHLrPzmFZe5yXgRSIbPhYQ/edit?usp=sharing",
+          "type": "sheets"
+        }
+      ]
+    },
+    {
+      "id": "system",
+      "title": "System",
+      "description": "ระบบในการทำงาน",
+      "icon": "computer",
+      "links": [
+        {
+          "id": "system-01",
+          "title": "Gisweb",
+          "url": "https://192.11.0.11/IBSWeb/index.jsp",
+          "type": "system"
+        },
+        {
+          "id": "system-02",
+          "title": "Back office (Retail)",
+          "url": "https://back-office.easysunday.com/en/",
+          "type": "system"
+        },
+        {
+          "id": "system-03",
+          "title": "Salesforce",
+          "url": "https://sundaytechnologies.my.salesforce.com/",
+          "type": "system"
+        },
+        {
+          "id": "system-04",
+          "title": "ebaocloud (ดีชัวรันส์)",
+          "url": "https://th.ebaocloud.com/gi/html/index.html",
+          "type": "system"
+        },
+        {
+          "id": "system-05",
+          "title": "Crescent Health TPA",
+          "url": "https://tpa.easysunday.care/login",
+          "type": "system"
+        },
+        {
+          "id": "system-06",
+          "title": "EB 2.0",
+          "url": "https://eb-back-office.easysunday.com/",
+          "type": "system"
+        },
+        {
+          "id": "system-07",
+          "title": "Back office (Motor Claim)",
+          "url": "https://backoffice.sundayinsurance.co.th/motor/motor-claim/claims/all",
+          "type": "system"
+        },
+        {
+          "id": "system-08",
+          "title": "Login เข้าระบบ Gadget",
+          "url": "https://admin.easysunday.com/travel/user/login",
+          "type": "system"
+        },
+        {
+          "id": "system-09",
+          "title": "Gadget Admin",
+          "url": "https://admin.easysunday.com/gadget",
+          "type": "system"
+        },
+        {
+          "id": "system-10",
+          "title": "Dtac Health",
+          "url": "https://admin.easysunday.com/dtac-health",
+          "type": "system"
+        },
+        {
+          "id": "system-11",
+          "title": "Metabase",
+          "url": "https://metabase.easysunday.com/dashboard/238-ndc-data-checking?%25E0%25B9%2580%25E0%25B8%25A5%25E0%25B8%2582%25E0%25B8%2581%25E0%25B8%25A3%25E0%25B8%25A1%25E0%25B8%259B%25E0%25B8%25B1%25E0%25B8%2582%25E0%25B8%2581%25E0%25B8%25B2%25E0%25B8%25A3%25E0%25B8%2599%25E0%25B8%25B1%25E0%25B8%2594%25E0%25B8%25AB%25E0%25B8%25A1%25E0%25B8%25B2%25E0%25B8%25A2&appName=Suvey-836806994",
+          "type": "system",
+          "originalUrl": "https://metabase.easysunday.com/dashboard/238-ndc-data-checking?%25E0%25B9%2580%25E0%25B8%25A5%25E0%25B8%2582%25E0%25B8%2581%25E0%25B8%25A3%25E0%25B8%25A1%25E0%25B  8%259B%25E0%25B8%25B1%25E0%25B8%2582%25E0%25B8%2581%25E0%25B8%25B2%25E0%25B8%25A3%25E0%25B8%2599%25E0%25B8%25B1%25E0%25B8%2594%25E0%25B8%25AB%25E0%25B8%25A1%25E0%25B8%25B2%25E0%25B8%25A2&appName=Suvey-836806994"
+        }
+      ]
+    },
+    {
+      "id": "customer-service",
+      "title": "Customer Service",
+      "description": "ตารางงานและระบบบริหารจัดการ",
+      "icon": "support_agent",
+      "links": [
+        {
+          "id": "customer-service-01",
+          "title": "ตารางงาน 2026",
+          "url": "https://docs.google.com/spreadsheets/d/1w_Lz5OQ1T9vmXEfYoMY_lKAXijsGrPSIaek3abYZ9wA/edit?gid=887972947#gid=887972947",
+          "type": "sheets"
+        },
+        {
+          "id": "customer-service-02",
+          "title": "ลงขอวันหยุด",
+          "url": "https://docs.google.com/spreadsheets/d/1QZWUVAdO0zYwZKdFaLB9XtNZsW-DrSsutSZhmgKKY4A/edit?gid=980555552#gid=980555552",
+          "type": "sheets"
+        },
+        {
+          "id": "customer-service-03",
+          "title": "ฟอร์ม QA โต้แย้งคะแนน",
+          "url": "https://docs.google.com/forms/d/1aUefV0ZnT3GeWp1P7-_E8lPEmC39cP5cbz7sbtxdUZA/previewResponse",
+          "type": "forms"
+        },
+        {
+          "id": "customer-service-04",
+          "title": "เกณฑ์การให้คะแนน QA",
+          "url": "https://docs.google.com/spreadsheets/d/1k9IR1I3dpfMYgKj0pMXeyWIvRumt0_eKThc68pNcfkw/edit?gid=793324533#gid=793324533",
+          "type": "sheets"
+        },
+        {
+          "id": "customer-service-05",
+          "title": "ปฏิทินตารางเทรนนิ่ง",
+          "url": "https://calendar.google.com/calendar/u/0/r/week",
+          "type": "calendar"
+        },
+        {
+          "id": "customer-service-06",
+          "title": "ระบบลงลาพักร้อน/ลาป่วย",
+          "url": "https://e-hr.easysunday.com/webtime/",
+          "type": "system"
+        },
+        {
+          "id": "customer-service-07",
+          "title": "กฏระเบียบและข้อบังคับ",
+          "url": "https://docs.google.com/document/d/1dmXHzG1Ami-CeYBHaiLDxwqobQqE_VfZ_l5szQRgIHM/edit?tab=t.0",
+          "type": "docs"
+        },
+        {
+          "id": "customer-service-08",
+          "title": "KPI 2026",
+          "url": "https://docs.google.com/spreadsheets/d/1-JoRH4_Orq9n5GKmYSsbohjKmO8E4Um42SVYnJTQntA/edit?gid=780507390#gid=780507390",
+          "type": "sheets"
+        },
+        {
+          "id": "customer-service-09",
+          "title": "Miss Call",
+          "url": "https://docs.google.com/spreadsheets/d/1vuQNsFrizVKRGWR42B7ImYf_3LRce2aArUZawuOESB0/edit?gid=731204230#gid=731204230",
+          "type": "sheets"
+        },
+        {
+          "id": "customer-service-10",
+          "title": "Follow-up Case",
+          "url": "https://docs.google.com/spreadsheets/d/1vuQNsFrizVKRGWR42B7ImYf_3LRce2aArUZawuOESB0/edit?gid=1806934152#gid=1806934152",
+          "type": "sheets"
+        }
+      ]
+    },
+    {
+      "id": "general",
+      "title": "General",
+      "description": "ข้อมูลทั่วไปในการทำงาน",
+      "icon": "folder_open",
+      "links": [
+        {
+          "id": "general-01",
+          "title": "ชื่อพนักงานในเครือซันเดย์",
+          "url": "https://docs.google.com/spreadsheets/d/18eDL6uO5H2qkPuj_7atJibpaDcfoMg3F8XnfqBRl7ps/edit?usp=sharing",
+          "type": "sheets"
+        }
+      ]
+    }
+  ]
+}
